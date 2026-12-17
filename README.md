@@ -1,8 +1,12 @@
-# 면접연습실 · 한국어 구술 문제은행
+# 면접연습실
 
-신입 CS 기본기와 응용 질문을 소리 내어 연습하는 공개 자료입니다. [분야별 목록 보기](CATALOG.md)에서 질문을 고르고 먼저 답해 보세요. 이어서 모범 답변과 꼬리 질문을 비교합니다.
+**한 문제를 내 말로 설명하고, 모범 답변과 비교한 뒤 꼬리 질문까지 이어 가는 한국어 면접 연습입니다.**
 
-**[새 문제 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=question.yml) · [꼬리 질문 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=follow.yml) · [👍 추천순 보기](https://github.com/mobrava/interview-lab-kr/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc)**
+[![면접연습실 Mac 공개판 시연 · 질문 선택, 모범 답변, 공부 메모와 꼬리 질문, 문제은행 확인](media/demo.gif)](https://raw.githubusercontent.com/mobrava/interview-lab-kr/main/media/demo.mp4)
+
+[소개 영상 보기 · 28초 · 1080p MP4](https://raw.githubusercontent.com/mobrava/interview-lab-kr/main/media/demo.mp4)　·　[문제 목록](CATALOG.md)　·　[새 문제 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=question.yml)　·　[꼬리 질문 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=follow.yml)　·　[👍 추천순](https://github.com/mobrava/interview-lab-kr/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc)
+
+영상은 공개용 Mac 앱에서 예시 메모로 촬영했습니다. 이 저장소에는 문제은행과 참여·검증 자료를 제공합니다. 앱의 **문제은행 업데이트**에서 서명된 버전을 확인하고 직접 적용할 수 있습니다.
 
 ## 참여하기
 
