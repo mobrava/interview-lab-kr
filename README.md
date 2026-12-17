@@ -2,11 +2,38 @@
 
 **한 문제를 내 말로 설명하고, 모범 답변과 비교한 뒤 꼬리 질문까지 이어 가는 한국어 면접 연습입니다.**
 
+**Apple Silicon · macOS 14 이상**　|　앱 1.0 · 공개 문제은행 v1 · 315문제
+
+ → **이 Mac에 관하여**에서 칩이 **Apple M…**인지 확인하세요. Intel Mac은 지원하지 않습니다.
+
+> 이 앱은 임시 서명한 빌드로 Apple Developer ID 서명과 공증을 받지 않았습니다. 첫 실행 때 macOS가 개발자나 안전성을 확인할 수 없다며 실행을 차단할 수 있습니다. [Apple의 안전한 실행 안내](https://support.apple.com/ko-kr/102445)
+
+### [↓ Mac용 다운로드 · ZIP](https://github.com/mobrava/interview-lab-kr/releases/latest/download/InterviewLab-Mac.zip)　[릴리스 및 SHA-256](https://github.com/mobrava/interview-lab-kr/releases/latest)
+
 [![면접연습실 Mac 공개판 시연 · 질문 선택, 모범 답변, 공부 메모와 꼬리 질문, 문제은행 확인](media/demo.gif)](https://raw.githubusercontent.com/mobrava/interview-lab-kr/main/media/demo.mp4)
 
 [소개 영상 보기 · 28초 · 1080p MP4](https://raw.githubusercontent.com/mobrava/interview-lab-kr/main/media/demo.mp4)　·　[문제 목록](CATALOG.md)　·　[새 문제 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=question.yml)　·　[꼬리 질문 제안](https://github.com/mobrava/interview-lab-kr/issues/new?template=follow.yml)　·　[👍 추천순](https://github.com/mobrava/interview-lab-kr/issues?q=is%3Aissue%20is%3Aopen%20sort%3Areactions-%2B1-desc)
 
-영상은 공개용 Mac 앱에서 예시 메모로 촬영했습니다. 이 저장소에는 문제은행과 참여·검증 자료를 제공합니다. 앱의 **문제은행 업데이트**에서 서명된 버전을 확인하고 직접 적용할 수 있습니다.
+영상은 공개용 Mac 앱에서 예시 메모로 촬영했습니다. 공유판 앱은 GitHub Releases에서 받을 수 있습니다.
+
+## 설치와 첫 연습
+
+1. **다운로드** 폴더에서 `InterviewLab-Mac.zip`을 더블클릭합니다. 이미 압축이 풀렸다면 다음 단계로 넘어가세요.
+2. **면접연습실 공유판**을 Finder 왼쪽 **응용 프로그램**으로 드래그합니다.
+3. **응용 프로그램**에서 앱을 열고 **신입 기본기 → 네트워크**를 선택하세요. TCP와 UDP의 차이를 말한 뒤 **답변했어요**를 누르면 모범 답변과 공부 메모가 열립니다.
+
+<details>
+<summary><b>처음 열 때 macOS에서 차단되나요?</b></summary>
+
+공식 릴리스에서 받았고 앱의 출처와 안전성을 신뢰할 때만 진행하세요. 개발자나 공증을 확인할 수 없다는 경고를 닫고 **시스템 설정 → 개인정보 보호 및 보안** 아래에서 **면접연습실 공유판**을 확인한 뒤 **그래도 열기 → 열기**를 선택합니다. 이 앱에만 적용됩니다.
+
+**손상, 악성 소프트웨어, 컴퓨터에 해를 끼칠 수 있다는 경고**가 보이면 열지 말고 중단하세요. [Apple의 Mac 앱 안전하게 열기 안내](https://support.apple.com/ko-kr/102445)
+
+</details>
+
+기본 연습과 메모는 가입이나 추가 설치 없이 오프라인으로 됩니다. 기록은 이 Mac에 저장됩니다. 선택 기능인 Codex 튜터에는 Codex CLI와 별도 계정 연결이 필요합니다.
+
+**새 문제 받기**　오늘 → 문제은행 업데이트 → 문제은행 업데이트 확인 → 변경 내용 확인 후 적용. 앱 자체를 업데이트하려면 연습 설정에서 기록을 백업하고 공유판을 종료한 뒤 같은 이름의 앱을 교체하세요.
 
 ## 참여하기
 
